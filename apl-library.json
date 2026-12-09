@@ -1,20 +1,20 @@
 {
-  "name": "2dcomboselector",
-  "package": "2dcomboselector",
-  "version": "1.0.0",
-  "title": "مكتبة 2dcomboselector — مكتبة combo_selector للغة APL للغة APL",
-  "description": "مكتبة combo_selector للغة APL. كلمات عربية للغة APL تلف حزمة combo_selector.",
-  "entry": "2dcomboselector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "2dcomboselector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "2dcomboselector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-2dcomboselector"
+ "name": "2dcomboselector",
+ "package": "2dcomboselector",
+ "version": "1.0.0",
+ "title": "مكتبة 2dcomboselector للغة APL",
+ "description": "مكتبة combo_selector للغة APL. كلمات عربية للغة APL تلف حزمة combo_selector.",
+ "entry": "2dcomboselector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "2dcomboselector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "2dcomboselector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-2dcomboselector"
 }
